@@ -26,3 +26,17 @@ X: https://x.com/amitesh_rera
 IMPORTANT:
 The social URLs are based on the usernames shown in the supplied image. If any platform uses a different profile URL, replace the corresponding href in contact.html.
 The RERA number is displayed as supplied by the requester. Verify current status directly on the official Karnataka RERA portal before publication.
+
+CHANNEL PARTNER ADDITIONS
+=========================
+- channel-partners.html — developer/builder partnership directory
+- properties.html — project directory
+- project-template.html — duplicate this file for each project
+- Navigation updated across the website
+
+Suggested workflow:
+1. Add a channel partner card to channel-partners.html.
+2. Add the partner's projects to properties.html.
+3. Duplicate project-template.html and rename it, e.g. project-skyline.html.
+4. Replace bracketed fields with verified project information.
+5. Add a link to the project page from properties.html.
